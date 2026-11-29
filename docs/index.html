@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="./style.css">
 <script type="module" src="./app.js"></script>
+<script type="module" src="./watchlist.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -54,7 +55,7 @@
     </article>
   </section>
   <section id="inventory" data-view hidden><div class="panel"><span class="badge">Feed disconnected</span><h2>No verified listings available</h2><p>Matching listings will appear after a verified source connects and completes its first import.</p><a class="button" href="#dashboard">View search criteria</a></div></section>
-  <section id="watchlist" data-view hidden><div class="panel"><h2>Your saved vehicles</h2><p>Private watchlists will be available once sign-in and storage are configured.</p><a class="button" href="#inventory">View inventory</a></div></section>
+  <section id="watchlist" data-view hidden><div class="panel"><h2>Your saved vehicles</h2><p id="watchlist-status" role="status">Sign-in is loading. If this message persists, refresh the page.</p><button type="button" class="button" id="watchlist-account" disabled>Sign in with Google</button><ul id="saved-listings"></ul><a class="button" href="#inventory">View inventory</a></div></section>
   <section id="compare" data-view hidden><div class="panel"><h2>Compare vehicles side by side</h2><p>Comparison will be available when there are verified listings to select.</p><a class="button" href="#inventory">View inventory</a></div></section>
   <section id="reliability" data-view hidden><div class="panel"><h2>Model reliability</h2><p>Verified reliability records are pending. The prior reliability update is unresolved.</p><a class="button" href="#admin">View source health</a></div></section>
   <section id="market-trends" data-view hidden><div class="panel"><h2>Price and inventory trends</h2><p>Historical listing snapshots are pending. Trends will appear when there is enough verified data.</p><a class="button" href="#admin">View source health</a></div></section>
@@ -72,7 +73,7 @@
     </div>
     <div class="panel">
       <h2>Accounts and storage</h2>
-      <dl class="criteria"><div><dt>Firebase Authentication</dt><dd>Not configured</dd></div><div><dt>Cloud Firestore</dt><dd>Not configured</dd></div></dl>
+      <dl class="criteria"><div><dt>Firebase Authentication</dt><dd>Google sign-in available from Watchlist</dd></div><div><dt>Cloud Firestore</dt><dd>Private watchlist access requires published rules</dd></div></dl>
     </div>
   </section>
   <footer>MIKETOWN Auto Finder</footer>
