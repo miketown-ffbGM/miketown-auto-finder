@@ -1,0 +1,69 @@
+:root {
+  --navy: #143250;
+  --teal: #1DC2BB;
+  --gray: #C2C2C2;
+  --ink: #173451;
+  --muted: #516479;
+  --line: #dce3e9;
+  font: 500 100%/1.6 Montserrat, system-ui, sans-serif;
+  color: var(--ink);
+  background: #f3f6f9;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; grid-template-columns: 15rem minmax(0, 1fr); }
+a { color: inherit; }
+a:focus-visible, [tabindex]:focus-visible { outline: 3px solid #157e79; outline-offset: 4px; }
+.sidebar a:focus-visible, .notice a:focus-visible { outline-color: var(--teal); }
+.skip { position: absolute; top: 1rem; left: 1rem; transform: translateY(-240%); background: white; padding: .6rem 1rem; z-index: 1; }
+.skip:focus { transform: none; }
+.sidebar { background: var(--navy); color: #fff; padding: 2rem 1.15rem; }
+.brand { display: flex; align-items: center; gap: .75rem; padding: .15rem .45rem 2rem; font-weight: 800; letter-spacing: .08em; text-decoration: none; line-height: 1.25; }
+.brand small { display: block; color: var(--gray); font-size: .76rem; letter-spacing: .14em; }
+.mark { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: .65rem; background: var(--teal); color: var(--navy); font-size: 1.2rem; }
+nav { display: grid; gap: .3rem; }
+nav a { border-radius: .5rem; padding: .65rem .9rem; color: #dbe5ee; font-size: .9rem; font-weight: 600; text-decoration: none; }
+nav a:hover { background: #234664; }
+nav a[aria-current] { background: var(--teal); color: var(--navy); font-weight: 800; }
+main { width: 100%; max-width: 86rem; padding: clamp(1rem, 4vw, 4rem); }
+header { margin-bottom: 1.6rem; }
+.eyebrow { margin: 0 0 .4rem; color: #32605f; font-size: .8rem; letter-spacing: .12em; font-weight: 800; }
+h1, h2, h3 { line-height: 1.22; margin: 0 0 .6rem; }
+h1 { font-size: clamp(2rem, 5vw, 3.45rem); letter-spacing: -.06em; }
+h2 { font-size: clamp(1.25rem, 3vw, 1.65rem); letter-spacing: -.035em; }
+h3 { font-size: 1.03rem; }
+p { margin: .45rem 0 1rem; }
+.summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .85rem; }
+.summary > div, .panel { background: #fff; border: 1px solid var(--line); border-radius: .95rem; padding: clamp(1rem, 2.4vw, 1.7rem); }
+.summary p { margin: 0; color: var(--muted); font-weight: 700; font-size: .875rem; }
+.summary strong { display: block; font-size: 2rem; margin-top: .3rem; }
+.notice { margin: 1rem 0; background: var(--navy); color: white; padding: clamp(1.25rem, 3.3vw, 2.5rem); border-radius: .95rem; border-bottom: 4px solid var(--teal); }
+.notice p { color: #e0e9f1; }
+.badge { display: inline-block; background: #dff6f4; color: #1b5250; font-weight: 800; font-size: .83rem; border-radius: 10rem; padding: .2rem .7rem; margin-bottom: .75rem; }
+.button { display: inline-block; padding: .55rem .85rem; border-radius: .45rem; color: var(--navy); background: var(--teal); text-decoration: none; font-weight: 800; font-size: .88rem; }
+.button:hover { background: #79e2de; }
+.panel + .panel { margin-top: 1rem; }
+.criteria { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem 1.2rem; margin: 1rem 0 1.3rem; }
+.criteria > div { border-top: 1px solid var(--line); padding-top: .55rem; }
+dt { font-weight: 800; font-size: .85rem; }
+dd { margin: .2rem 0 0; color: var(--muted); }
+.models { display: flex; flex-wrap: wrap; gap: .45rem; list-style: none; padding: 0; margin: .7rem 0 0; }
+.models li { background: #eef3f7; border-radius: .45rem; padding: .3rem .6rem; font-size: .88rem; }
+.table-scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 33rem; text-align: left; }
+th, td { padding: .75rem; border-bottom: 1px solid var(--line); }
+thead { background: #edf4f7; }
+footer { margin-top: 1.8rem; color: var(--muted); font-size: .8rem; }
+@media (max-width: 68rem) {
+  .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .criteria { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 46rem) {
+  body { display: block; }
+  .sidebar { padding: .9rem 1rem; }
+  .brand { padding: 0 0 .7rem; }
+  nav { display: flex; flex-wrap: wrap; }
+  nav a { padding: .45rem .55rem; }
+}
+@media (max-width: 26rem) {
+  .criteria { grid-template-columns: 1fr; }
+}
