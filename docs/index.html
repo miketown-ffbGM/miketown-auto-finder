@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="MIKETOWN Auto Finder tracks verified used-car listings around West Seattle.">
+<title>MIKETOWN Auto Finder</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<aside class="sidebar">
+  <a class="brand" href="#dashboard"><span class="mark" aria-hidden="true">M</span><span>MIKETOWN<small>AUTO FINDER</small></span></a>
+  <nav aria-label="Main navigation">
+    <a href="#dashboard" aria-current="page">Dashboard</a>
+    <a href="#inventory">Inventory</a>
+    <a href="#watchlist">Watchlist</a>
+    <a href="#compare">Compare</a>
+    <a href="#reliability">Reliability</a>
+    <a href="#market-trends">Market Trends</a>
+    <a href="#admin">Admin</a>
+  </nav>
+</aside>
+<main id="main">
+  <header><p class="eyebrow">WEST SEATTLE · 100-MILE SEARCH</p><h1 tabindex="-1">Dashboard</h1></header>
+  <noscript>Enable JavaScript to navigate Auto Finder.</noscript>
+  <section id="dashboard" data-view aria-label="Dashboard overview">
+    <div class="summary">
+      <div><p>Matching vehicles</p><strong aria-label="Unavailable">—</strong></div>
+      <div><p>Within target budget</p><strong aria-label="Unavailable">—</strong></div>
+      <div><p>New listings</p><strong aria-label="Unavailable">—</strong></div>
+      <div><p>Price reductions</p><strong aria-label="Unavailable">—</strong></div>
+    </div>
+    <div class="notice"><span class="badge">Awaiting data</span><h2>Verified inventory is offline</h2>
+      <p>Inventory totals and price changes will appear after the first successful import.</p><a class="button" href="#admin">View source health</a>
+    </div>
+    <article class="panel">
+      <h2>Search criteria</h2>
+      <dl class="criteria">
+        <div><dt>Model year</dt><dd>2021 or newer</dd></div>
+        <div><dt>Advertised price</dt><dd>$17,000–$20,000 target · $25,000 provisional ceiling</dd></div>
+        <div><dt>Mileage</dt><dd>Under 30,000 miles preferred · 50,000 miles maximum</dd></div>
+        <div><dt>Search radius</dt><dd>100 miles from West Seattle</dd></div>
+        <div><dt>Vehicle history</dt><dd>Clean title and no reported accidents</dd></div>
+        <div><dt>Certification</dt><dd>Certified pre-owned preferred</dd></div>
+      </dl>
+      <h3>Eligible models</h3>
+      <ul class="models">
+        <li>Volkswagen Tiguan / Taos AWD</li><li>Toyota RAV4 AWD</li><li>Honda CR-V AWD</li>
+        <li>Subaru Crosstrek / Forester</li><li>Acura RDX SH-AWD</li><li>Audi Q3 / Q5 quattro</li>
+      </ul>
+    </article>
+  </section>
+  <section id="inventory" data-view hidden><div class="panel"><span class="badge">Feed disconnected</span><h2>No verified listings available</h2><p>Matching listings will appear after a verified source connects and completes its first import.</p><a class="button" href="#dashboard">View search criteria</a></div></section>
+  <section id="watchlist" data-view hidden><div class="panel"><h2>Your saved vehicles</h2><p>Private watchlists will be available once sign-in and storage are configured.</p><a class="button" href="#inventory">View inventory</a></div></section>
+  <section id="compare" data-view hidden><div class="panel"><h2>Compare vehicles side by side</h2><p>Comparison will be available when there are verified listings to select.</p><a class="button" href="#inventory">View inventory</a></div></section>
+  <section id="reliability" data-view hidden><div class="panel"><h2>Model reliability</h2><p>Verified reliability records are pending. The prior reliability update is unresolved.</p><a class="button" href="#admin">View source health</a></div></section>
+  <section id="market-trends" data-view hidden><div class="panel"><h2>Price and inventory trends</h2><p>Historical listing snapshots are pending. Trends will appear when there is enough verified data.</p><a class="button" href="#admin">View source health</a></div></section>
+  <section id="admin" data-view hidden>
+    <div class="panel">
+      <h2>Data freshness and source health</h2>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Source status table"><table>
+        <thead><tr><th scope="col">Source</th><th scope="col">Status</th><th scope="col">Last successful update</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Verified inventory</th><td>Not connected</td><td>None yet</td></tr>
+          <tr><th scope="row">Reliability records</th><td>Prior update unresolved</td><td>Unavailable</td></tr>
+          <tr><th scope="row">Market snapshots</th><td>Awaiting inventory history</td><td>None yet</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div class="panel">
+      <h2>Accounts and storage</h2>
+      <dl class="criteria"><div><dt>Firebase Authentication</dt><dd>Not configured</dd></div><div><dt>Cloud Firestore</dt><dd>Not configured</dd></div></dl>
+    </div>
+  </section>
+  <footer>MIKETOWN Auto Finder</footer>
+</main>
+</body>
+</html>
